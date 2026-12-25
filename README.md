@@ -1,16 +1,60 @@
-## Hi there 👋
 
-<!--
-**YorimochGrau/YorimochGrau** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8B0000,100:E50914&height=240&section=header&text=%20Edlyn&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Junior%20Developer&descAlignY=58&descSize=18" alt="F. Edlyn Anggio" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/FEdlynn">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=E50914&center=true&vCenter=true&width=600&lines=Hello%2C+Call+Me+Lynn;Hobbyist+Programmer;Coding%2C+Travel%2C+CinematoGraphy" alt="Typing introduction" />
+</a>
+
+<br/>
+
+
+</div>
+
+## About me
+
+```yaml
+name: Edlyn
+Status: College Student
+location: Indonesia
+currently_learning: [Python, Java Script, Web Development] 
+interests: [Programming, Technology, Videography]        
+```
+
+## Tech stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark" alt="Tech stack icons" />
+</div>
+
+## Explore
+
+<details>
+<summary><b>🔴 What I'm working on</b></summary>
+<br/>
+
+- Coursework and practice websites
+- Improving my programming fundamentals
+
+</details>
+
+<details>
+<summary><b>⚫ My goals</b></summary>
+<br/>
+
+- [ ] Publish my first Online website
+- [ ] Keep a steady Fundamental Training Daily
+
+</details>
+
+## Connect
+
+<div align="center">
+
+<a href="mailto:feedlynanggio"><img src="https://img.shields.io/badge/Email-E50914?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://instagram.com/lynnnney"><img src="https://img.shields.io/badge/Instagram-8B0000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E50914,50:8B0000,100:000000&height=130&section=footer" alt="" />
+
+</div>
