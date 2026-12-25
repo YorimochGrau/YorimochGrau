@@ -52,7 +52,7 @@ interests: [Programming, Technology, Videography]
 
 <div align="center">
 
-<a href="mailto:feedlynanggio"><img src="https://img.shields.io/badge/Email-E50914?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:feedlynanggio@Gmail.com"><img src="https://img.shields.io/badge/Email-E50914?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://instagram.com/lynnnney"><img src="https://img.shields.io/badge/Instagram-8B0000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E50914,50:8B0000,100:000000&height=130&section=footer" alt="" />
