@@ -48,6 +48,18 @@ interests: [Programming, Technology, Videography]
 
 </details>
 
+## GitHub activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YorimochGrau&theme=radical" width="100%" alt="Profile summary" />
+
+<img src="https://streak-stats.demolab.com?user=YorimochGrau&background=000000&border=8B0000&ring=E50914&fire=E50914&currStreakLabel=E50914&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999" alt="Contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YorimochGrau&bg_color=000000&color=ffffff&line=E50914&point=ffffff&area=true&area_color=8B0000&hide_border=true" width="100%" alt="Contribution graph" />
+
+</div>
+
 ## Connect
 
 <div align="center">
