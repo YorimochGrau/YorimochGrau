@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8B0000,100:E50914&height=240&section=header&text=%20Edlyn&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Junior%20Developer&descAlignY=58&descSize=18" alt="F. Edlyn Anggio" />
 
 <a href="https://github.com/FEdlynn">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=E50914&center=true&vCenter=true&width=600&lines=Hello%2C+Call+Me+Lynn;Hobbyist+Programmer;Coding%2C+Travel%2C+CinematoGraphy" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=E50914&center=true&vCenter=true&width=600&lines=Hello%2C+Call+Me+Lynn;Hobbyist+Programmer" alt="Typing introduction" />
 </a>
 
 <br/>
@@ -19,7 +19,7 @@ name: Edlyn
 Status: College Student
 location: Indonesia
 currently_learning: [Python, Java Script, Web Development] 
-interests: [Programming, Technology, Videography]        
+interests: [Programming, Technology]        
 ```
 
 ## Tech stack
